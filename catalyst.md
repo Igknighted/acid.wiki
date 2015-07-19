@@ -1,4 +1,4 @@
-`catalyst` is a small database abstraction layer that utilizes MySQLi. The class is stored in `3rdparty/catalyst.class.php` and is included in `drop/acid.php`. In `acid.php` `catalyst` is fist setup by doing the following:
+`catalyst` is a small database abstraction layer that utilizes MySQLi. The class is stored in `components/catalyst.class.php` and is included in `drop/acid.php`. In `acid.php` `catalyst` is fist setup by doing the following:
 ```
 $db = new mysql(..., ..., ..., ...);
 catalyst::setlink($db);
