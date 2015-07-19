@@ -11,6 +11,7 @@ test.php
 The contents of text.php can simply be this:
 ```
 <?php
+require('drop/acid.php');
 echo 'Hello World';
 ```
   
