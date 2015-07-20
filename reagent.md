@@ -1,4 +1,4 @@
-Face it... you can't trust the users of your application. With `reagent`, you can at least validate what they are giving you. Note that SQL injection is prevented by `catalyst` and `reagent` is only meant to ensure prevention of XSS and strings of input.  
+Face it... you can't trust the users of your application. With `reagent`, you can at least validate what they are giving you. Note that SQL injection is prevented by `catalyst` and `reagent` is only meant to ensure prevention of XSS and strings of input. Also `htmLawed` is packaged in `drop/3rdparty/htmLawed.php` and is used in `reagent` for the HTML parsing commands. The htmLawed function is available anywhere you use `acid`.  
   
 The `reagent` class is defined in `drop/components/reagent.class.php` and it already has a variable defined: `$reagent`.  
   
