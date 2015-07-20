@@ -15,13 +15,17 @@ echo "<br>";
 Below are the various methods available.  
   
 `reagent::clean_html($dirty_html)`  
-Removes dirty HTML and only leaves safe HTML behind. It prevents XSS attempts.  
+Removes dirty HTML and only leaves safe HTML behind. It prevents XSS attempts. 
+   
 `reagent::purge_html($dirty_html)`  
 Removes all HTML and only provides HTML-free output.  
+  
 `reagent::validate_email($email)`  
 Returns `true` if the email provided looks valid.  
+  
 `reagent::validate_ip($ip)`  
 Returns `true` if the IP address provided looks valid (this will match IPv4 and IPv6).  
+  
 `reagent::validate_length($str, $min, $max)`  
 Returns `true` if the the length of `$str` provided is equal to or between `$min` and/or `$max`. It is used for checking the length of a string.  
 
