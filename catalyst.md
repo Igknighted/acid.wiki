@@ -66,7 +66,7 @@ require('drop/acid.php');
 
 $example = new example();
 
-$example->findby('example_id', 1);
+$example->findall();
 
 do {
 	echo $example->get('firstname');
