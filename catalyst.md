@@ -21,7 +21,21 @@ class example extends catalyst {
 	public $primary_key = 'example_id';
 }
 ```
-The `$table_name` variable should match the table you intend to interact with when using the `example` class. All tables are required to have primary keys and `$primary_key` should be set to whatever the table's primary key is.
+The `$table_name` variable should match the table you intend to interact with when using the `example` class. All tables are required to have primary keys and `$primary_key` should be set to whatever the table's primary key is.  
+  
+Actions or tasks that are related to this model should be built into a function for consistency like in the following example. This is good for things like `ENUM` fields where you need to turn something into readable text.
+```
+<?php
+class example extends catalyst {
+	public $table_name = 'example';
+	public $primary_key = 'example_id';
+
+	public function task_name(){
+		// do your task here. You can use $this->get(), $this->set(), $this->save(), $this->delete() in the current scope 
+		return 'This does nothing yet';
+	}
+}
+```
 
 # Create new entries
 Creating a new entry is extremely simple. You simply make an instance of your model class and use the `set(field_name, new_value)` function to set up the new entry. Then you just make a call to `save()` to save it. After it is saved, the variable used to represent the model will have the new primary key as well. So you don't have to do any further work to interact with your new entry.
